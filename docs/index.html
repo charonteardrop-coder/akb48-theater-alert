@@ -817,6 +817,15 @@
     const key = Object.keys(unitTable).find((k) => String(s.title).normalize('NFKC').includes(k.normalize('NFKC')));
     if (!key || (s.members || []).length < 4) return '';
     const res = assignUnits(unitTable[key], s.members, unitKnown[key]);
+    {
+      // 空きが1つ・余ったメンバーが1人なら、その人が入るはず（点線で表示）
+      const placed0 = new Set(res.flatMap((so) => so.slots.map((sl) => sl.name)).filter(Boolean));
+      const left = s.members.filter((n) => !placed0.has(n));
+      const holes = res.flatMap((so) => so.slots.filter((sl) => !sl.name));
+      if (holes.length && left.length === 1 && new Set(res.flatMap((so, si) => so.slots.map((sl, pi) => sl.name ? null : so.positions[pi].map(unorm).join('|'))).filter(Boolean)).size === 1) holes.forEach((sl) => { sl.name = left[0]; sl.sure = false; });
+      // 担当が1人も分からない（初めての組み合わせばかり）ときは、？を並べずにひとこと
+      if (!res.some((so) => so.slots.some((sl) => sl.name))) return '<details class="units"><summary>ユニット担当</summary><p class="foot">この公演のメンバーの担当はまだ分からないよ。公演後に分かったら反映するね。</p></details>';
+    }
     let maybe = false;
     const who = (sl) => {
       if (!sl.name) return '<span class="unknown">？</span>';
@@ -829,7 +838,7 @@
     const placed = new Set(res.flatMap((so) => so.slots.map((sl) => sl.name)).filter(Boolean));
     const extra = s.members.filter((n) => !placed.has(n));
     const gap = res.some((so) => so.slots.some((sl) => !sl.name));
-    const newPos = gap && extra.length ? `<p class="foot">「？」のところは、${extra.map(esc).join('・')}が入る新しいポジションかも（公演後に分かるよ）</p>` : '';
+    const newPos = gap && extra.length ? `<p class="foot">「？」のところは、${extra.map(esc).join('・')}の誰かが入るはず（公演後に分かるよ）</p>` : '';
     return `<details class="units"${mine ? ' data-mine' : ''}><summary>ユニット担当</summary><ol>${items}</ol>${newPos}<p class="foot">出演メンバーとポジション表から割り出してるよ。${maybe ? '点線の人は入れ替わりの可能性あり。' : ''}メンバー変更があるとずれることがあるよ</p></details>`;
   }
 
