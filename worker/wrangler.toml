@@ -12,3 +12,7 @@ database_name = "oshi-gekijo-alert"
 database_id = "2610c4ef-2507-416f-ac5f-1fa7cdb8d7d9"
 
 # ADMIN_TOKEN は wrangler secret put ADMIN_TOKEN で設定（16文字以上のランダム文字列）
+
+# GitHub Actions の「劇場公演チェック」を10分おきに起こす（GH_TOKEN は wrangler secret put GH_TOKEN で設定）
+[triggers]
+crons = ["*/10 * * * *"]

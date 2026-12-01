@@ -136,7 +136,20 @@ function icsResponse(url) {
   return new Response(body, { headers: { 'content-type': 'text/calendar; charset=utf-8', 'content-disposition': `inline; filename="${name}"`, 'cache-control': 'no-store' } });
 }
 
+// GitHub の定期実行（cron）は混んでると数時間止まることがあるので、Worker の Cron Trigger から10分おきに起こす
+async function kickCheck(env) {
+  if (!env.GH_TOKEN) return;
+  const repo = env.GH_REPO || 'charonteardrop-coder/akb48-theater-alert';
+  const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/check.yml/dispatches`, {
+    method: 'POST',
+    headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: 'application/vnd.github+json', 'x-github-api-version': '2022-11-28', 'user-agent': 'akb48-booking-alert-worker', 'content-type': 'application/json' },
+    body: JSON.stringify({ ref: 'main' }),
+  });
+  if (r.status !== 204) console.log('workflow_dispatch failed', r.status, await r.text());
+}
+
 export default {
+  async scheduled(event, env, ctx) { ctx.waitUntil(kickCheck(env)); },
   async fetch(req, env) {
     const url = new URL(req.url);
     const h = cors(req, env);
