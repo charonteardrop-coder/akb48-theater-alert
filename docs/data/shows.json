@@ -97,15 +97,15 @@
         "name": "お見送り会参加権付きロビー観覧チケット",
         "short": "ロビー観覧",
         "lobby": true,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-11-21T07:00:00.000000Z",
         "end": "2026-11-30T07:00:00.000000Z",
         "applyUrl": null,
         "price": 1800
       }
     ],
-    "fp": "215241:soldout,215242:soldout,215243:soldout,215244:soldout,215245:soldout,215246:soldout,215247:ended|奥本カイリ,小栗有以,久保姫菜乃,倉野尾成美,下尾みう,髙橋彩音,正鋳真優,近藤沙樹"
+    "fp": "215241:soldout,215242:soldout,215243:soldout,215244:soldout,215245:soldout,215246:soldout,215247:soldout|奥本カイリ,小栗有以,久保姫菜乃,倉野尾成美,下尾みう,髙橋彩音,正鋳真優,近藤沙樹"
   },
   {
     "id": 386672,
@@ -273,8 +273,8 @@
         "name": "一般枠",
         "short": "一般",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-11-21T07:00:00.000000Z",
         "end": "2026-11-30T07:00:00.000000Z",
         "applyUrl": null,
@@ -285,8 +285,8 @@
         "name": "ファミリー・カップル枠",
         "short": "ファミカプ",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-11-21T07:00:00.000000Z",
         "end": "2026-11-30T07:00:00.000000Z",
         "applyUrl": null,
@@ -297,8 +297,8 @@
         "name": "女性・小中学生枠",
         "short": "女性・小中学生",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-11-21T07:00:00.000000Z",
         "end": "2026-11-30T07:00:00.000000Z",
         "applyUrl": null,
@@ -321,15 +321,15 @@
         "name": "お見送り会参加権付きロビー観覧チケット",
         "short": "ロビー観覧",
         "lobby": true,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-11-21T07:00:00.000000Z",
         "end": "2026-12-02T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CAF:TZY:12fa8",
+        "applyUrl": null,
         "price": 1800
       }
     ],
-    "fp": "215256:soldout,215257:soldout,215258:ended,215259:ended,215260:ended,215261:soldout,215262:open|川村結衣,行天優莉奈,工藤華純,佐藤綺星,下尾みう,永野芹佳,成田香姫奈,橋本恵理子,橋本陽菜,畠山希美,福岡聖菜,水島美結,八木愛月,大賀彩姫,近藤沙樹,森川優"
+    "fp": "215256:soldout,215257:soldout,215258:soldout,215259:soldout,215260:soldout,215261:soldout,215262:ended|川村結衣,行天優莉奈,工藤華純,佐藤綺星,下尾みう,永野芹佳,成田香姫奈,橋本恵理子,橋本陽菜,畠山希美,福岡聖菜,水島美結,八木愛月,大賀彩姫,近藤沙樹,森川優"
   },
   {
     "id": 386674,
@@ -389,8 +389,8 @@
         "name": "一般枠",
         "short": "一般",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-11-21T07:00:00.000000Z",
         "end": "2026-11-30T07:00:00.000000Z",
         "applyUrl": null,
@@ -401,8 +401,8 @@
         "name": "ファミリー・カップル枠",
         "short": "ファミカプ",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-11-21T07:00:00.000000Z",
         "end": "2026-11-30T07:00:00.000000Z",
         "applyUrl": null,
@@ -413,8 +413,8 @@
         "name": "女性・小中学生枠",
         "short": "女性・小中学生",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-11-21T07:00:00.000000Z",
         "end": "2026-11-30T07:00:00.000000Z",
         "applyUrl": null,
@@ -437,15 +437,15 @@
         "name": "お見送り会参加権付きロビー観覧チケット",
         "short": "ロビー観覧",
         "lobby": true,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-11-21T07:00:00.000000Z",
         "end": "2026-12-02T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CAG:U05:40988",
+        "applyUrl": null,
         "price": 1800
       }
     ],
-    "fp": "215263:soldout,215264:soldout,215265:ended,215266:ended,215267:ended,215268:soldout,215269:open|川村結衣,行天優莉奈,工藤華純,佐藤綺星,下尾みう,永野芹佳,成田香姫奈,橋本恵理子,橋本陽菜,畠山希美,福岡聖菜,水島美結,八木愛月,大賀彩姫,近藤沙樹,森川優"
+    "fp": "215263:soldout,215264:soldout,215265:soldout,215266:soldout,215267:soldout,215268:soldout,215269:ended|川村結衣,行天優莉奈,工藤華純,佐藤綺星,下尾みう,永野芹佳,成田香姫奈,橋本恵理子,橋本陽菜,畠山希美,福岡聖菜,水島美結,八木愛月,大賀彩姫,近藤沙樹,森川優"
   },
   {
     "id": 386675,
@@ -838,11 +838,11 @@
         "name": "映像倉庫会員枠",
         "short": "映像倉庫",
         "lobby": false,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-11-21T07:00:00.000000Z",
         "end": "2026-12-02T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CAM:U0C:2cb29",
+        "applyUrl": null,
         "price": 4300
       },
       {
@@ -850,11 +850,11 @@
         "name": "柱の会 会員枠",
         "short": "柱の会",
         "lobby": false,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-11-21T07:00:00.000000Z",
         "end": "2026-12-02T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CAM:U0D:cca43",
+        "applyUrl": null,
         "price": 4300
       },
       {
@@ -898,11 +898,11 @@
         "name": "100発98中権利",
         "short": "100発98中",
         "lobby": false,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-11-21T07:00:00.000000Z",
         "end": "2026-12-02T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CAM:U0H:80aad",
+        "applyUrl": null,
         "price": 4300
       },
       {
@@ -918,7 +918,7 @@
         "price": 1800
       }
     ],
-    "fp": "215302:open,215303:open,215304:open,215305:open,215306:open,215307:open,215308:open|秋山由奈,太田有紀,奥本カイリ,川村結衣,工藤華純,久保姫菜乃,迫由芽実,長友彩海,成田香姫奈,橋本恵理子,畠山希美,平田侑希,水島美結,八木愛月,山口結愛,大賀彩姫"
+    "fp": "215302:ended,215303:ended,215304:open,215305:open,215306:open,215307:ended,215308:open|秋山由奈,太田有紀,奥本カイリ,川村結衣,工藤華純,久保姫菜乃,迫由芽実,長友彩海,成田香姫奈,橋本恵理子,畠山希美,平田侑希,水島美結,八木愛月,山口結愛,大賀彩姫"
   },
   {
     "id": 386681,
