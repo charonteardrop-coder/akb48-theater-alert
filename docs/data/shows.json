@@ -1,221 +1,5 @@
 [
   {
-    "id": 386882,
-    "url": "https://akb48.zaiko.io/e/2026s-1212-1300",
-    "name": "12月12日 13:00開演 「夢のポップスター」公演",
-    "title": "「夢のポップスター」公演",
-    "note": "",
-    "date": "2026-12-12",
-    "label": "12/12(土)",
-    "time": "13:00",
-    "start": "2026-12-12T04:00:00.000000Z",
-    "members": [
-      "奥本カイリ",
-      "小栗有以",
-      "久保姫菜乃",
-      "下尾みう",
-      "髙橋彩音",
-      "成田香姫奈",
-      "山内瑞葵",
-      "山﨑空"
-    ],
-    "slots": [
-      {
-        "id": 215889,
-        "name": "映像倉庫会員枠",
-        "short": "映像倉庫",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-05T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 215890,
-        "name": "柱の会 会員枠",
-        "short": "柱の会",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-05T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 215891,
-        "name": "一般枠",
-        "short": "一般",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-07T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 215892,
-        "name": "ファミリー・カップル枠",
-        "short": "ファミカプ",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-07T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 215893,
-        "name": "女性・小中学生枠",
-        "short": "女性・小中学生",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-07T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 215894,
-        "name": "100発98中権利",
-        "short": "100発98中",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-05T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 215895,
-        "name": "お見送り会参加権付きロビー観覧チケット",
-        "short": "ロビー観覧",
-        "lobby": true,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-09T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 1800
-      }
-    ],
-    "fp": "215889:soldout,215890:soldout,215891:soldout,215892:soldout,215893:soldout,215894:soldout,215895:soldout|奥本カイリ,小栗有以,久保姫菜乃,下尾みう,髙橋彩音,成田香姫奈,山内瑞葵,山﨑空"
-  },
-  {
-    "id": 386883,
-    "url": "https://akb48.zaiko.io/e/2026d-1212-1730",
-    "name": "12月12日 17:30開演 「夢のポップスター」公演",
-    "title": "「夢のポップスター」公演",
-    "note": "",
-    "date": "2026-12-12",
-    "label": "12/12(土)",
-    "time": "17:30",
-    "start": "2026-12-12T08:30:00.000000Z",
-    "members": [
-      "奥本カイリ",
-      "小栗有以",
-      "久保姫菜乃",
-      "下尾みう",
-      "髙橋彩音",
-      "成田香姫奈",
-      "山内瑞葵",
-      "山﨑空"
-    ],
-    "slots": [
-      {
-        "id": 215896,
-        "name": "映像倉庫会員枠",
-        "short": "映像倉庫",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-05T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 215897,
-        "name": "柱の会 会員枠",
-        "short": "柱の会",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-05T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 215898,
-        "name": "一般枠",
-        "short": "一般",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-07T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 215899,
-        "name": "ファミリー・カップル枠",
-        "short": "ファミカプ",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-07T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 215900,
-        "name": "女性・小中学生枠",
-        "short": "女性・小中学生",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-07T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 215901,
-        "name": "100発98中権利",
-        "short": "100発98中",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-05T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 215902,
-        "name": "お見送り会参加権付きロビー観覧チケット",
-        "short": "ロビー観覧",
-        "lobby": true,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-01T07:00:00.000000Z",
-        "end": "2026-12-09T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 1800
-      }
-    ],
-    "fp": "215896:soldout,215897:soldout,215898:soldout,215899:soldout,215900:soldout,215901:soldout,215902:soldout|奥本カイリ,小栗有以,久保姫菜乃,下尾みう,髙橋彩音,成田香姫奈,山内瑞葵,山﨑空"
-  },
-  {
     "id": 386884,
     "url": "https://akb48.zaiko.io/e/2026t-1213-1300",
     "name": "12月13日 13:00開演「ＲＥＳＥＴ」公演",
@@ -313,15 +97,15 @@
         "name": "お見送り会参加権付きロビー観覧チケット",
         "short": "ロビー観覧",
         "lobby": true,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-01T07:00:00.000000Z",
         "end": "2026-12-10T07:00:00.000000Z",
         "applyUrl": null,
         "price": 1800
       }
     ],
-    "fp": "215903:soldout,215904:soldout,215905:soldout,215906:soldout,215907:soldout,215908:soldout,215909:ended|黒須遥香,徳永羚海,永野芹佳,橋本陽菜,福岡聖菜,布袋百椛,大賀彩姫,丸山ひなた"
+    "fp": "215903:soldout,215904:soldout,215905:soldout,215906:soldout,215907:soldout,215908:soldout,215909:soldout|黒須遥香,徳永羚海,永野芹佳,橋本陽菜,福岡聖菜,布袋百椛,大賀彩姫,丸山ひなた"
   },
   {
     "id": 386885,
@@ -421,15 +205,15 @@
         "name": "お見送り会参加権付きロビー観覧チケット",
         "short": "ロビー観覧",
         "lobby": true,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-01T07:00:00.000000Z",
         "end": "2026-12-10T07:00:00.000000Z",
         "applyUrl": null,
         "price": 1800
       }
     ],
-    "fp": "215910:soldout,215911:soldout,215912:soldout,215913:soldout,215914:soldout,215915:soldout,215916:ended|黒須遥香,徳永羚海,永野芹佳,橋本陽菜,福岡聖菜,布袋百椛,大賀彩姫,丸山ひなた"
+    "fp": "215910:soldout,215911:soldout,215912:soldout,215913:soldout,215914:soldout,215915:soldout,215916:soldout|黒須遥香,徳永羚海,永野芹佳,橋本陽菜,福岡聖菜,布袋百椛,大賀彩姫,丸山ひなた"
   },
   {
     "id": 386886,
@@ -597,8 +381,8 @@
         "name": "一般枠",
         "short": "一般",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-01T07:00:00.000000Z",
         "end": "2026-12-10T07:00:00.000000Z",
         "applyUrl": null,
@@ -609,8 +393,8 @@
         "name": "ファミリー・カップル枠",
         "short": "ファミカプ",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-01T07:00:00.000000Z",
         "end": "2026-12-10T07:00:00.000000Z",
         "applyUrl": null,
@@ -621,8 +405,8 @@
         "name": "女性・小中学生枠",
         "short": "女性・小中学生",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-01T07:00:00.000000Z",
         "end": "2026-12-10T07:00:00.000000Z",
         "applyUrl": null,
@@ -645,15 +429,15 @@
         "name": "お見送り会参加権付きロビー観覧チケット",
         "short": "ロビー観覧",
         "lobby": true,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-12-01T07:00:00.000000Z",
         "end": "2026-12-12T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CE8:UaL:6d4a6",
+        "applyUrl": null,
         "price": 1800
       }
     ],
-    "fp": "215925:soldout,215926:soldout,215927:ended,215928:ended,215929:ended,215930:soldout,215931:open|新井彩永,岩立沙穂,太田有紀,工藤華純,久保姫菜乃,迫由芽実,永野芹佳,橋本恵理子,畠山希美,福岡聖菜,布袋百椛,正鋳真優,水島美結,山口結愛,大賀彩姫,髙橋舞桜"
+    "fp": "215925:soldout,215926:soldout,215927:soldout,215928:soldout,215929:soldout,215930:soldout,215931:ended|新井彩永,岩立沙穂,太田有紀,工藤華純,久保姫菜乃,迫由芽実,永野芹佳,橋本恵理子,畠山希美,福岡聖菜,布袋百椛,正鋳真優,水島美結,山口結愛,大賀彩姫,髙橋舞桜"
   },
   {
     "id": 386889,
@@ -689,8 +473,8 @@
         "name": "映像倉庫会員枠",
         "short": "映像倉庫",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-01T07:00:00.000000Z",
         "end": "2026-12-10T07:00:00.000000Z",
         "applyUrl": null,
@@ -701,8 +485,8 @@
         "name": "柱の会 会員枠",
         "short": "柱の会",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-01T07:00:00.000000Z",
         "end": "2026-12-10T07:00:00.000000Z",
         "applyUrl": null,
@@ -713,11 +497,11 @@
         "name": "一般枠",
         "short": "一般",
         "lobby": false,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-12-01T07:00:00.000000Z",
         "end": "2026-12-12T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CE9:UaO:ffcfd",
+        "applyUrl": null,
         "price": 4300
       },
       {
@@ -725,11 +509,11 @@
         "name": "ファミリー・カップル枠",
         "short": "ファミカプ",
         "lobby": false,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-12-01T07:00:00.000000Z",
         "end": "2026-12-12T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CE9:UaP:9e0d3",
+        "applyUrl": null,
         "price": 4300
       },
       {
@@ -737,11 +521,11 @@
         "name": "女性・小中学生枠",
         "short": "女性・小中学生",
         "lobby": false,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-12-01T07:00:00.000000Z",
         "end": "2026-12-12T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CE9:UaQ:09d95",
+        "applyUrl": null,
         "price": 4300
       },
       {
@@ -749,8 +533,8 @@
         "name": "100発98中権利",
         "short": "100発98中",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-01T07:00:00.000000Z",
         "end": "2026-12-10T07:00:00.000000Z",
         "applyUrl": null,
@@ -769,7 +553,7 @@
         "price": 1800
       }
     ],
-    "fp": "215932:ended,215933:ended,215934:open,215935:open,215936:open,215937:ended,215938:open|川村結衣,工藤華純,髙橋彩音,千葉恵里,徳永羚海,永野芹佳,橋本恵理子,橋本陽菜,畠山希美,平田侑希,正鋳真優,水島美結,山口結愛,丸山ひなた,髙橋舞桜,田中沙友利"
+    "fp": "215932:soldout,215933:soldout,215934:ended,215935:ended,215936:ended,215937:soldout,215938:open|川村結衣,工藤華純,髙橋彩音,千葉恵里,徳永羚海,永野芹佳,橋本恵理子,橋本陽菜,畠山希美,平田侑希,正鋳真優,水島美結,山口結愛,丸山ひなた,髙橋舞桜,田中沙友利"
   },
   {
     "id": 386890,
