@@ -281,8 +281,8 @@
         "name": "一般枠",
         "short": "一般",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-11T07:00:00.000000Z",
         "end": "2026-12-17T07:00:00.000000Z",
         "applyUrl": null,
@@ -293,8 +293,8 @@
         "name": "ファミリー・カップル枠",
         "short": "ファミカプ",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-11T07:00:00.000000Z",
         "end": "2026-12-17T07:00:00.000000Z",
         "applyUrl": null,
@@ -305,8 +305,8 @@
         "name": "女性・小中学生枠",
         "short": "女性・小中学生",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-11T07:00:00.000000Z",
         "end": "2026-12-17T07:00:00.000000Z",
         "applyUrl": null,
@@ -337,7 +337,7 @@
         "price": 1800
       }
     ],
-    "fp": "216428:soldout,216429:soldout,216430:ended,216431:ended,216432:ended,216433:soldout,216434:ended|黒須遥香,平田侑希,福岡聖菜,布袋百椛,武藤小麟,山﨑空,山根涼羽,丸山ひなた"
+    "fp": "216428:soldout,216429:soldout,216430:soldout,216431:soldout,216432:soldout,216433:soldout,216434:ended|黒須遥香,平田侑希,福岡聖菜,布袋百椛,武藤小麟,山﨑空,山根涼羽,丸山ひなた"
   },
   {
     "id": 387043,
@@ -473,8 +473,8 @@
         "name": "映像倉庫会員枠",
         "short": "映像倉庫",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-11T07:00:00.000000Z",
         "end": "2026-12-17T07:00:00.000000Z",
         "applyUrl": null,
@@ -485,8 +485,8 @@
         "name": "柱の会 会員枠",
         "short": "柱の会",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-11T07:00:00.000000Z",
         "end": "2026-12-17T07:00:00.000000Z",
         "applyUrl": null,
@@ -533,8 +533,8 @@
         "name": "100発98中権利",
         "short": "100発98中",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-11T07:00:00.000000Z",
         "end": "2026-12-17T07:00:00.000000Z",
         "applyUrl": null,
@@ -553,7 +553,7 @@
         "price": 1800
       }
     ],
-    "fp": "216448:ended,216449:ended,216450:ended,216451:ended,216452:ended,216453:ended,216454:open|岩立沙穂,太田有紀,坂川陽香,迫由芽実,徳永羚海,山口結愛,田中沙友利,渡邉葵心"
+    "fp": "216448:soldout,216449:soldout,216450:ended,216451:ended,216452:ended,216453:soldout,216454:open|岩立沙穂,太田有紀,坂川陽香,迫由芽実,徳永羚海,山口結愛,田中沙友利,渡邉葵心"
   },
   {
     "id": 387046,
