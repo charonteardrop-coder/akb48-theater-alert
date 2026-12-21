@@ -429,15 +429,15 @@
         "name": "お見送り会参加権付きロビー観覧チケット",
         "short": "ロビー観覧",
         "lobby": true,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-12-11T07:00:00.000000Z",
         "end": "2026-12-21T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CGF:Ujc:a72ca",
+        "applyUrl": null,
         "price": 1800
       }
     ],
-    "fp": "216448:soldout,216449:soldout,216450:ended,216451:ended,216452:ended,216453:soldout,216454:open|岩立沙穂,太田有紀,坂川陽香,迫由芽実,徳永羚海,山口結愛,田中沙友利,渡邉葵心"
+    "fp": "216448:soldout,216449:soldout,216450:ended,216451:ended,216452:ended,216453:soldout,216454:ended|岩立沙穂,太田有紀,坂川陽香,迫由芽実,徳永羚海,山口結愛,田中沙友利,渡邉葵心"
   },
   {
     "id": 387046,
