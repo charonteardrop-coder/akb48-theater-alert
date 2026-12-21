@@ -1,121 +1,5 @@
 [
   {
-    "id": 387036,
-    "url": "https://akb48.zaiko.io/e/2026-1221-1830",
-    "name": "12月21日 18:30開演 「M.T.に捧ぐ」公演",
-    "title": "「M.T.に捧ぐ」公演",
-    "note": "",
-    "date": "2026-12-21",
-    "label": "12/21(月)",
-    "time": "18:30",
-    "start": "2026-12-21T09:30:00.000000Z",
-    "members": [
-      "秋山由奈",
-      "伊藤百花",
-      "小栗有以",
-      "行天優莉奈",
-      "倉野尾成美",
-      "坂川陽香",
-      "佐藤綺星",
-      "下尾みう",
-      "長友彩海",
-      "成田香姫奈",
-      "福岡聖菜",
-      "八木愛月",
-      "山内瑞葵",
-      "山﨑空",
-      "近藤沙樹",
-      "渡邉葵心"
-    ],
-    "slots": [
-      {
-        "id": 216413,
-        "name": "映像倉庫会員枠",
-        "short": "映像倉庫",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-11T07:00:00.000000Z",
-        "end": "2026-12-14T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 216414,
-        "name": "柱の会 会員枠",
-        "short": "柱の会",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-11T07:00:00.000000Z",
-        "end": "2026-12-14T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 216415,
-        "name": "一般枠",
-        "short": "一般",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-11T07:00:00.000000Z",
-        "end": "2026-12-16T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 216416,
-        "name": "ファミリー・カップル枠",
-        "short": "ファミカプ",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-11T07:00:00.000000Z",
-        "end": "2026-12-16T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 216417,
-        "name": "女性・小中学生枠",
-        "short": "女性・小中学生",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-11T07:00:00.000000Z",
-        "end": "2026-12-16T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 216418,
-        "name": "100発98中権利",
-        "short": "100発98中",
-        "lobby": false,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-11T07:00:00.000000Z",
-        "end": "2026-12-14T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 4300
-      },
-      {
-        "id": 216419,
-        "name": "お見送り会参加権付きロビー観覧チケット",
-        "short": "ロビー観覧",
-        "lobby": true,
-        "status": "soldout",
-        "label": "在庫なし",
-        "start": "2026-12-11T07:00:00.000000Z",
-        "end": "2026-12-18T07:00:00.000000Z",
-        "applyUrl": null,
-        "price": 1800
-      }
-    ],
-    "fp": "216413:soldout,216414:soldout,216415:soldout,216416:soldout,216417:soldout,216418:soldout,216419:soldout|秋山由奈,伊藤百花,小栗有以,行天優莉奈,倉野尾成美,坂川陽香,佐藤綺星,下尾みう,長友彩海,成田香姫奈,福岡聖菜,八木愛月,山内瑞葵,山﨑空,近藤沙樹,渡邉葵心"
-  },
-  {
     "id": 387040,
     "url": "https://akb48.zaiko.io/e/2026t-1222-1830",
     "name": "12月22日 18:30開演「ＲＥＳＥＴ」公演",
@@ -213,15 +97,15 @@
         "name": "お見送り会参加権付きロビー観覧チケット",
         "short": "ロビー観覧",
         "lobby": true,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-11T07:00:00.000000Z",
         "end": "2026-12-19T07:00:00.000000Z",
         "applyUrl": null,
         "price": 1800
       }
     ],
-    "fp": "216428:soldout,216429:soldout,216430:soldout,216431:soldout,216432:soldout,216433:soldout,216434:ended|黒須遥香,平田侑希,福岡聖菜,布袋百椛,武藤小麟,山﨑空,山根涼羽,丸山ひなた"
+    "fp": "216428:soldout,216429:soldout,216430:soldout,216431:soldout,216432:soldout,216433:soldout,216434:soldout|黒須遥香,平田侑希,福岡聖菜,布袋百椛,武藤小麟,山﨑空,山根涼羽,丸山ひなた"
   },
   {
     "id": 387043,
@@ -381,8 +265,8 @@
         "name": "一般枠",
         "short": "一般",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-11T07:00:00.000000Z",
         "end": "2026-12-19T07:00:00.000000Z",
         "applyUrl": null,
@@ -393,8 +277,8 @@
         "name": "ファミリー・カップル枠",
         "short": "ファミカプ",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-11T07:00:00.000000Z",
         "end": "2026-12-19T07:00:00.000000Z",
         "applyUrl": null,
@@ -405,8 +289,8 @@
         "name": "女性・小中学生枠",
         "short": "女性・小中学生",
         "lobby": false,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-11T07:00:00.000000Z",
         "end": "2026-12-19T07:00:00.000000Z",
         "applyUrl": null,
@@ -437,7 +321,7 @@
         "price": 1800
       }
     ],
-    "fp": "216448:soldout,216449:soldout,216450:ended,216451:ended,216452:ended,216453:soldout,216454:ended|岩立沙穂,太田有紀,坂川陽香,迫由芽実,徳永羚海,山口結愛,田中沙友利,渡邉葵心"
+    "fp": "216448:soldout,216449:soldout,216450:soldout,216451:soldout,216452:soldout,216453:soldout,216454:ended|岩立沙穂,太田有紀,坂川陽香,迫由芽実,徳永羚海,山口結愛,田中沙友利,渡邉葵心"
   },
   {
     "id": 387046,
