@@ -205,15 +205,15 @@
         "name": "お見送り会参加権付きロビー観覧チケット",
         "short": "ロビー観覧",
         "lobby": true,
-        "status": "ended",
-        "label": "抽選受付終了",
+        "status": "soldout",
+        "label": "在庫なし",
         "start": "2026-12-11T07:00:00.000000Z",
         "end": "2026-12-22T07:00:00.000000Z",
         "applyUrl": null,
         "price": 1800
       }
     ],
-    "fp": "216455:soldout,216456:soldout,216457:soldout,216458:soldout,216459:soldout,216460:soldout,216461:ended|奥本カイリ,正鋳真優,大賀彩姫,丸山ひなた,髙橋舞桜,田中沙友利,牧戸愛茉,渡邉葵心"
+    "fp": "216455:soldout,216456:soldout,216457:soldout,216458:soldout,216459:soldout,216460:soldout,216461:soldout|奥本カイリ,正鋳真優,大賀彩姫,丸山ひなた,髙橋舞桜,田中沙友利,牧戸愛茉,渡邉葵心"
   },
   {
     "id": 387319,
@@ -265,11 +265,11 @@
         "name": "一般枠",
         "short": "一般",
         "lobby": false,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-12-22T07:00:00.000000Z",
         "end": "2026-12-24T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CL5:UyG:6100c",
+        "applyUrl": null,
         "price": 4300
       },
       {
@@ -277,11 +277,11 @@
         "name": "ファミリー・カップル枠",
         "short": "ファミカプ",
         "lobby": false,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-12-22T07:00:00.000000Z",
         "end": "2026-12-24T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CL5:UyH:a60ba",
+        "applyUrl": null,
         "price": 4300
       },
       {
@@ -289,11 +289,11 @@
         "name": "女性・小中学生枠",
         "short": "女性・小中学生",
         "lobby": false,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-12-22T07:00:00.000000Z",
         "end": "2026-12-24T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CL5:UyI:4df17",
+        "applyUrl": null,
         "price": 4300
       },
       {
@@ -321,6 +321,6 @@
         "price": 1800
       }
     ],
-    "fp": "217412:ended,217413:ended,217414:open,217415:open,217416:open,217417:ended,217418:open|久保姫菜乃,迫由芽実,徳永羚海,橋本陽菜,畠山希美,布袋百椛,正鋳真優,山口結愛"
+    "fp": "217412:ended,217413:ended,217414:ended,217415:ended,217416:ended,217417:ended,217418:open|久保姫菜乃,迫由芽実,徳永羚海,橋本陽菜,畠山希美,布袋百椛,正鋳真優,山口結愛"
   }
 ]
