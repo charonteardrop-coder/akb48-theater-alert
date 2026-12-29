@@ -1,11 +1,6 @@
 {
   "bootstrapped": true,
   "backfilled": true,
-  "openNotified": [
-    387319
-  ],
-  "sentReminders": [
-    "387319:2026-12-23T07:00:00.000000Z",
-    "387319:2026-12-24T07:00:00.000000Z"
-  ]
+  "openNotified": [],
+  "sentReminders": []
 }
