@@ -1,6 +1,13 @@
 {
   "bootstrapped": true,
   "backfilled": true,
-  "openNotified": [],
+  "openNotified": [
+    387409,
+    387411,
+    387412,
+    387413,
+    387415,
+    387416
+  ],
   "sentReminders": []
 }
