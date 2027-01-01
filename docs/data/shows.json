@@ -33,11 +33,11 @@
         "name": "映像倉庫会員枠",
         "short": "映像倉庫",
         "lobby": false,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-12-29T07:00:00.000000Z",
         "end": "2027-01-01T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CMx:UDL:0ced2",
+        "applyUrl": null,
         "price": 4300
       },
       {
@@ -45,11 +45,11 @@
         "name": "柱の会 会員枠",
         "short": "柱の会",
         "lobby": false,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-12-29T07:00:00.000000Z",
         "end": "2027-01-01T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CMx:UDM:e5ad7",
+        "applyUrl": null,
         "price": 4300
       },
       {
@@ -93,11 +93,11 @@
         "name": "100発98中権利",
         "short": "100発98中",
         "lobby": false,
-        "status": "open",
-        "label": "抽選受付期間中",
+        "status": "ended",
+        "label": "抽選受付終了",
         "start": "2026-12-29T07:00:00.000000Z",
         "end": "2027-01-01T07:00:00.000000Z",
-        "applyUrl": "https://akb48.zaiko.io/apply/1CMx:UDQ:f92a1",
+        "applyUrl": null,
         "price": 4300
       },
       {
@@ -113,7 +113,7 @@
         "price": 1800
       }
     ],
-    "fp": "217729:open,217730:open,217731:open,217732:open,217733:open,217734:open,217735:open|秋山由奈,新井彩永,太田有紀,小栗有以,行天優莉奈,倉野尾成美,坂川陽香,下尾みう,長友彩海,成田香姫奈,橋本恵理子,福岡聖菜,八木愛月,山内瑞葵,山﨑空,近藤沙樹"
+    "fp": "217729:ended,217730:ended,217731:open,217732:open,217733:open,217734:ended,217735:open|秋山由奈,新井彩永,太田有紀,小栗有以,行天優莉奈,倉野尾成美,坂川陽香,下尾みう,長友彩海,成田香姫奈,橋本恵理子,福岡聖菜,八木愛月,山内瑞葵,山﨑空,近藤沙樹"
   },
   {
     "id": 387411,
