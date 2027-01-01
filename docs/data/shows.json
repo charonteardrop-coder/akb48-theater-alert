@@ -456,6 +456,132 @@
     "fp": "217754:open,217755:open,217756:open,217757:open,217758:open,217759:open,217760:open|黒須遥香,永野芹佳,橋本陽菜,布袋百椛,大賀彩姫,丸山ひなた,田中沙友利,渡邉葵心"
   },
   {
+    "id": 387129,
+    "url": "https://akb48.zaiko.io/e/2027a-0113-1430",
+    "name": "1月13日 14:30開演　AKB48 13期生 15周年記念公演",
+    "title": "AKB48 13期生 15周年記念公演",
+    "note": "",
+    "date": "2027-01-13",
+    "label": "1/13(水)",
+    "time": "14:30",
+    "start": "2027-01-13T05:30:00.000000Z",
+    "members": [],
+    "slots": [
+      {
+        "id": 216741,
+        "name": "映像倉庫会員枠",
+        "short": "映像倉庫",
+        "lobby": false,
+        "status": "upcoming",
+        "label": "抽選受付開始前",
+        "start": "2027-01-02T07:00:00.000000Z",
+        "end": "2027-01-06T07:00:00.000000Z",
+        "applyUrl": null,
+        "price": 13500
+      },
+      {
+        "id": 216742,
+        "name": "柱の会 会員枠",
+        "short": "柱の会",
+        "lobby": false,
+        "status": "upcoming",
+        "label": "抽選受付開始前",
+        "start": "2027-01-02T07:00:00.000000Z",
+        "end": "2027-01-06T07:00:00.000000Z",
+        "applyUrl": null,
+        "price": 13500
+      },
+      {
+        "id": 216743,
+        "name": "一般枠",
+        "short": "一般",
+        "lobby": false,
+        "status": "upcoming",
+        "label": "抽選受付開始前",
+        "start": "2027-01-02T07:00:00.000000Z",
+        "end": "2027-01-08T07:00:00.000000Z",
+        "applyUrl": null,
+        "price": 13500
+      },
+      {
+        "id": 216744,
+        "name": "お見送り会参加権付きロビー観覧チケット",
+        "short": "ロビー観覧",
+        "lobby": true,
+        "status": "upcoming",
+        "label": "抽選受付開始前",
+        "start": "2027-01-02T07:00:00.000000Z",
+        "end": "2027-01-10T07:00:00.000000Z",
+        "applyUrl": null,
+        "price": 5300
+      }
+    ],
+    "fp": "216741:upcoming,216742:upcoming,216743:upcoming,216744:upcoming|"
+  },
+  {
+    "id": 387130,
+    "url": "https://akb48.zaiko.io/e/2027e-0113-1900",
+    "name": "1月13日 19:00開演　AKB48 13期生 15周年記念公演",
+    "title": "AKB48 13期生 15周年記念公演",
+    "note": "",
+    "date": "2027-01-13",
+    "label": "1/13(水)",
+    "time": "19:00",
+    "start": "2027-01-13T10:00:00.000000Z",
+    "members": [],
+    "slots": [
+      {
+        "id": 216749,
+        "name": "映像倉庫会員枠",
+        "short": "映像倉庫",
+        "lobby": false,
+        "status": "upcoming",
+        "label": "抽選受付開始前",
+        "start": "2027-01-02T07:00:00.000000Z",
+        "end": "2027-01-06T07:00:00.000000Z",
+        "applyUrl": null,
+        "price": 13500
+      },
+      {
+        "id": 216750,
+        "name": "柱の会 会員枠",
+        "short": "柱の会",
+        "lobby": false,
+        "status": "upcoming",
+        "label": "抽選受付開始前",
+        "start": "2027-01-02T07:00:00.000000Z",
+        "end": "2027-01-06T07:00:00.000000Z",
+        "applyUrl": null,
+        "price": 13500
+      },
+      {
+        "id": 216751,
+        "name": "一般枠",
+        "short": "一般",
+        "lobby": false,
+        "status": "upcoming",
+        "label": "抽選受付開始前",
+        "start": "2027-01-02T07:00:00.000000Z",
+        "end": "2027-01-08T07:00:00.000000Z",
+        "applyUrl": null,
+        "price": 13500
+      },
+      {
+        "id": 216752,
+        "name": "お見送り会参加権付きロビー観覧チケット",
+        "short": "ロビー観覧",
+        "lobby": true,
+        "status": "upcoming",
+        "label": "抽選受付開始前",
+        "start": "2027-01-02T07:00:00.000000Z",
+        "end": "2027-01-10T07:00:00.000000Z",
+        "applyUrl": null,
+        "price": 5300
+      }
+    ],
+    "fp": "216749:upcoming,216750:upcoming,216751:upcoming,216752:upcoming|"
+  },
+  {
     "id": 387415,
     "url": "https://akb48.zaiko.io/e/2027yu-0114",
     "name": "1月14日 18:30開演 「夢のポップスター」公演",
