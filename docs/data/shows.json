@@ -472,11 +472,11 @@
         "name": "映像倉庫会員枠",
         "short": "映像倉庫",
         "lobby": false,
-        "status": "upcoming",
-        "label": "抽選受付開始前",
+        "status": "open",
+        "label": "抽選受付期間中",
         "start": "2027-01-02T07:00:00.000000Z",
         "end": "2027-01-06T07:00:00.000000Z",
-        "applyUrl": null,
+        "applyUrl": "https://akb48.zaiko.io/apply/1CI1:UnP:f2f02",
         "price": 13500
       },
       {
@@ -484,11 +484,11 @@
         "name": "柱の会 会員枠",
         "short": "柱の会",
         "lobby": false,
-        "status": "upcoming",
-        "label": "抽選受付開始前",
+        "status": "open",
+        "label": "抽選受付期間中",
         "start": "2027-01-02T07:00:00.000000Z",
         "end": "2027-01-06T07:00:00.000000Z",
-        "applyUrl": null,
+        "applyUrl": "https://akb48.zaiko.io/apply/1CI1:UnQ:5296e",
         "price": 13500
       },
       {
@@ -496,11 +496,11 @@
         "name": "一般枠",
         "short": "一般",
         "lobby": false,
-        "status": "upcoming",
-        "label": "抽選受付開始前",
+        "status": "open",
+        "label": "抽選受付期間中",
         "start": "2027-01-02T07:00:00.000000Z",
         "end": "2027-01-08T07:00:00.000000Z",
-        "applyUrl": null,
+        "applyUrl": "https://akb48.zaiko.io/apply/1CI1:UnR:5ed29",
         "price": 13500
       },
       {
@@ -508,15 +508,15 @@
         "name": "お見送り会参加権付きロビー観覧チケット",
         "short": "ロビー観覧",
         "lobby": true,
-        "status": "upcoming",
-        "label": "抽選受付開始前",
+        "status": "open",
+        "label": "抽選受付期間中",
         "start": "2027-01-02T07:00:00.000000Z",
         "end": "2027-01-10T07:00:00.000000Z",
-        "applyUrl": null,
+        "applyUrl": "https://akb48.zaiko.io/apply/1CI1:UnS:fe9f0",
         "price": 5300
       }
     ],
-    "fp": "216741:upcoming,216742:upcoming,216743:upcoming,216744:upcoming|"
+    "fp": "216741:open,216742:open,216743:open,216744:open|"
   },
   {
     "id": 387130,
@@ -535,11 +535,11 @@
         "name": "映像倉庫会員枠",
         "short": "映像倉庫",
         "lobby": false,
-        "status": "upcoming",
-        "label": "抽選受付開始前",
+        "status": "open",
+        "label": "抽選受付期間中",
         "start": "2027-01-02T07:00:00.000000Z",
         "end": "2027-01-06T07:00:00.000000Z",
-        "applyUrl": null,
+        "applyUrl": "https://akb48.zaiko.io/apply/1CI2:UnX:f7f51",
         "price": 13500
       },
       {
@@ -547,11 +547,11 @@
         "name": "柱の会 会員枠",
         "short": "柱の会",
         "lobby": false,
-        "status": "upcoming",
-        "label": "抽選受付開始前",
+        "status": "open",
+        "label": "抽選受付期間中",
         "start": "2027-01-02T07:00:00.000000Z",
         "end": "2027-01-06T07:00:00.000000Z",
-        "applyUrl": null,
+        "applyUrl": "https://akb48.zaiko.io/apply/1CI2:UnY:b3280",
         "price": 13500
       },
       {
@@ -559,11 +559,11 @@
         "name": "一般枠",
         "short": "一般",
         "lobby": false,
-        "status": "upcoming",
-        "label": "抽選受付開始前",
+        "status": "open",
+        "label": "抽選受付期間中",
         "start": "2027-01-02T07:00:00.000000Z",
         "end": "2027-01-08T07:00:00.000000Z",
-        "applyUrl": null,
+        "applyUrl": "https://akb48.zaiko.io/apply/1CI2:UnZ:c27d3",
         "price": 13500
       },
       {
@@ -571,15 +571,15 @@
         "name": "お見送り会参加権付きロビー観覧チケット",
         "short": "ロビー観覧",
         "lobby": true,
-        "status": "upcoming",
-        "label": "抽選受付開始前",
+        "status": "open",
+        "label": "抽選受付期間中",
         "start": "2027-01-02T07:00:00.000000Z",
         "end": "2027-01-10T07:00:00.000000Z",
-        "applyUrl": null,
+        "applyUrl": "https://akb48.zaiko.io/apply/1CI2:Uo0:b7c67",
         "price": 5300
       }
     ],
-    "fp": "216749:upcoming,216750:upcoming,216751:upcoming,216752:upcoming|"
+    "fp": "216749:open,216750:open,216751:open,216752:open|"
   },
   {
     "id": 387415,
